@@ -4,3 +4,5 @@ Git commands:
 3/ git commit
 4/ There are ways to ignore files that should not be 
    tracked
+5/ git push
+
