@@ -5,4 +5,5 @@ Git commands:
 4/ There are ways to ignore files that should not be 
    tracked
 5/ git push
+6/ git pull
 
